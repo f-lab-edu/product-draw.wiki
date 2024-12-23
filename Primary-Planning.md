@@ -33,4 +33,4 @@
 - 하나의 상품에 하나의 응모를 할 수 있다.
 
 ## ERD
-![Untitled (2)](https://github.com/user-attachments/assets/208cf317-8877-42f3-95d6-d5db195de343)
+![Untitled (3)](https://github.com/user-attachments/assets/e2972e3e-e161-4130-855d-c0ed6b130329)
