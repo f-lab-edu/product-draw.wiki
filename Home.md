@@ -1,2 +1,2 @@
 # Project Roles
-- [Git 커밋 메시지 컨벤션](Commit_Message_Convention)
+- [Git 커밋 메시지 컨벤션](https://github.com/f-lab-edu/product-draw/wiki/Commit-Message-Convention)
