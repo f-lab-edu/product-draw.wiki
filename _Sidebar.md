@@ -1,14 +1,10 @@
-// __Sidebar-WeView.md
+# Painning
+- [1차 기획](https://github.com/f-lab-edu/product-draw/wiki/Primary-Planning)
 
-<details>
-<summary>📝 1주차 주간 회고</summary>
-<div markdown="1">
-
-- [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김승현|👨🏻‍💻-WEEK-1-개인-회고록-김승현]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김우석|👨🏻‍💻-WEEK-1-개인-회고록-김우석]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김지원|👨🏻‍💻-WEEK-1-개인-회고록-김지원]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김태훈|👨🏻‍💻-WEEK-1-개인-회고록-김태훈]]
-
-</div>
-</details>
+# Rules
+## Business Rules
+- Use-Case 목록 
+- Validation 목록 
+## Project Rules
+- [Git 커밋 메시지 컨벤션](https://github.com/f-lab-edu/product-draw/wiki/Commit-Message-Convention)
+- 용어정리 : 
