@@ -1,10 +1,7 @@
-# Painning
-- [1차 기획](https://github.com/f-lab-edu/product-draw/wiki/Primary-Planning)
+### MAIN
+- [HOME](https://github.com/f-lab-edu/product-draw/wiki)
+- [프로젝트 소개](https://github.com/f-lab-edu/product-draw)
 
-# Rules
-## Business Rules
-- Use-Case 목록 
-- Validation 목록 
-## Project Rules
-- [Git 커밋 메시지 컨벤션](https://github.com/f-lab-edu/product-draw/wiki/Commit-Message-Convention)
-- 용어정리 : 
+### USE CASE
+- [응모, 결제](https://github.com/f-lab-edu/product-draw/wiki)
+- [상품](https://github.com/f-lab-edu/product-draw/wiki)
