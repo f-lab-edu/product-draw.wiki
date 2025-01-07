@@ -1,5 +1,5 @@
 # Painning
-- [1차 기획](https://github.com/f-lab-edu/product-draw/wiki/Primary-Planning)
+- [1차 기획](https://github.com/f-lab-edu/product-draw/wiki/Planning-%E2%80%90-1%EC%B0%A8-%EA%B8%B0%ED%9A%8D)
 
 # Rule 
 - [브랜치 네이밍 규칙](https://github.com/f-lab-edu/product-draw/wiki/Rule-%E2%80%90-Github%E2%80%90Flow-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99(%EC%9D%B4%EC%8A%88-%EA%B8%B0%EB%B0%98-%EB%84%A4%EC%9D%B4%EB%B0%8D))
